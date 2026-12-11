@@ -32,3 +32,7 @@ reducing weight and improving reliability.
 ### 2026-12-11
 - Presented project concept to mentor, got approval to start KiCad design
 - Created this repository
+- Completed KiCad tutorial (DigiKey, parts 1–5): schematic, symbols, fields, footprints, 3D models
+- Practice project: water alarm circuit
+- Problems solved: arc edit modes, KiCad 10 UI differences, 3D model alignment (SnapEDA model)
+- Started draft schematic: MCU, IMU, power, motor drivers (components not final)
